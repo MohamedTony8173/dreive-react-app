@@ -1,0 +1,59 @@
+.driver {
+  max-width: 1040px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  padding: 1rem;
+}
+
+.driver_left {
+  max-width: 512px;
+}
+
+.driver_left img {
+  width: 100%;
+}
+
+.driver h2 {
+  padding-top: 5%;
+  text-transform: capitalize;
+  font-size: 3rem;
+}
+.driver span {
+  color: rgb(0, 92, 153);
+}
+
+.driver p {
+  font-size: 1rem;
+  color: #444;
+}
+
+.driver button {
+  display: block;
+  padding: 10px 30px;
+  background: #144390;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  margin: 20px 0;
+}
+
+.driver button:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 720px) {
+  .driver {
+    grid-template-columns: 1fr;
+  }
+  .driver_left {
+    max-width: 100%;
+  }
+  .driver h2 {
+    font-size: 2rem;
+  }
+}

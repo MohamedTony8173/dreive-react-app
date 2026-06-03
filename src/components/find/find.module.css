@@ -1,0 +1,72 @@
+.find {
+  max-width: 1040px;
+  margin: 20px auto;
+}
+
+.heading {
+  width: 100%;
+}
+
+.find_h1 {
+  font-size: 3rem;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.heading_paragraph_bg {
+  max-width: 580px;
+  background: linear-gradient(45deg, rgb(202, 202, 243), rgb(222, 229, 255));
+  height: 30px;
+  margin: auto;
+  position: absolute;
+  left: 0;
+  right: 0;
+}
+
+.find_paragraph {
+  text-align: center;
+  margin: -15px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-transform: capitalize;
+  text-shadow: 0px 2px 5px #33333336;
+}
+
+.swiper_container {
+  padding: 5rem 0;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.card {
+  width: 100%;
+  border-radius: 5px;
+  box-shadow: 0px 2px 5px #00000025;
+}
+
+.card img {
+  width: 100%;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+  height: 200px;
+  background-position: center;
+  object-fit: cover;
+}
+
+.car_name {
+  text-transform: capitalize;
+  margin-left: 10px;
+  font-weight: bold;
+}
+
+@media (max-width: 720px) {
+  .swiper_container {
+    padding: 5rem 10px;
+  }
+  .heading_paragraph_bg {
+    height: 45px;
+  }
+  .find_h1 {
+    font-size: 2.5rem;
+  }
+}
